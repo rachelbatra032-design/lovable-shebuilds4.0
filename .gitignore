@@ -33,3 +33,8 @@ dist-ssr
 
 # TypeScript build info
 *.tsbuildinfo
+
+# Local environment (never commit)
+.env
+.env.*
+!.env.example
